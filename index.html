@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>TEAMLK - Área de Membros</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #000000, #0f2027);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .box {
+      background: #111;
+      padding: 30px;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 0 20px #00ffcc;
+    }
+    h1 {
+      color: #00ffcc;
+    }
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 15px 0;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #00ffcc;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #00cfa8;
+    }
+    .members {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box" id="login">
+    <h1>TEAMLK 🔥</h1>
+    <p>Digite sua Key de acesso</p>
+    <input type="password" id="key" placeholder="Ex: TEAMLK-FF01">
+    <button onclick="verificarKey()">Entrar</button>
+  </div>
+
+  <div class="box members" id="members">
+    <h1>Área de Membros 🔒</h1>
+    <p>Bem-vindo ao site oficial de Sensibilidade Free Fire</p>
+    <p>✔ Android e iOS</p>
+    <p>✔ Sensibilidades Leves e Pesadas</p>
+    <p>✔ Conteúdo exclusivo TEAMLK</p>
+  </div>
+
+  <script>
+    function verificarKey() {
+      const keyCorreta = "TEAMLK-FF01";
+      const keyDigitada = document.getElementById("key").value;
+
+      if (keyDigitada === keyCorreta) {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("members").style.display = "block";
+      } else {
+        alert("❌ Key incorreta!");
+      }
+    }
+  </script>
+
+</body>
+</html>
